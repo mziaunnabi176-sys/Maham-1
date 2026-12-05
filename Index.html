@@ -1,0 +1,526 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Little Smile For Maham 💗</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg,#ffe0ed,#eee0ff,#fff0f5);
+  color: #80516c;
+  text-align: center;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+header {
+  padding: 60px 15px 35px;
+}
+
+h1 {
+  color: #d45d98;
+  font-size: 34px;
+  margin: 15px 0;
+}
+
+h2 {
+  color: #d45d98;
+  margin-bottom: 15px;
+}
+
+p {
+  line-height: 1.8;
+}
+
+section {
+  width: 90%;
+  max-width: 650px;
+  margin: 25px auto;
+  padding: 28px 20px;
+  background: #ffffffdc;
+  border-radius: 25px;
+  box-shadow: 0 8px 25px #c77ba522;
+}
+
+button {
+  background: linear-gradient(120deg,#e77eac,#bd7be0);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 13px 23px;
+  margin: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: .3s;
+}
+
+button:hover {
+  transform: scale(1.06);
+}
+
+input {
+  padding: 14px;
+  border: 2px solid #edb6d2;
+  border-radius: 25px;
+  width: 85%;
+  max-width: 270px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.message {
+  background: #fff0f6;
+  padding: 20px;
+  border-radius: 18px;
+  margin-top: 15px;
+  min-height: 70px;
+  line-height: 1.9;
+}
+
+.gift {
+  font-size: 80px;
+  cursor: pointer;
+  margin: 20px;
+  animation: bounce 1.5s infinite;
+}
+
+.flower {
+  font-size: 32px;
+  margin: 12px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+footer {
+  padding: 35px 15px;
+}
+
+.heart {
+  position: fixed;
+  bottom: -30px;
+  animation: float 5s linear forwards;
+  pointer-events: none;
+  z-index: 10;
+}
+
+@keyframes bounce {
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes float {
+  to {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+#login {
+  min-height: 100vh;
+  padding: 100px 15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- PASSWORD SCREEN -->
+
+<div id="login">
+
+  <div class="flower">🌸 🦋 🌷</div>
+
+  <h1>A Little Surprise 💗</h1>
+
+  <p>Hey Maham! A little world is waiting for you.</p>
+
+  <p style="margin:20px">
+    Enter your special password 🎀
+  </p>
+
+  <input
+    type="password"
+    id="password"
+    placeholder="Enter Password"
+  >
+
+  <br>
+
+  <button onclick="unlock()">
+    Unlock My Surprise 💕
+  </button>
+
+  <p id="error" style="color:#d44;margin-top:15px"></p>
+
+</div>
+
+
+<!-- MAIN WEBSITE -->
+
+<div id="website" class="hidden">
+
+<header>
+
+  <div class="flower">🌷 🌸 🦋 🌸 🌷</div>
+
+  <h1>A Little Smile For Maham 💗</h1>
+
+  <p>
+    A little world of happiness, made just for you.
+  </p>
+
+  <p style="margin-top:15px">
+    Hey Maham! Are you ready for a surprise? 🥹
+  </p>
+
+  <button onclick="goTo('gift')">
+    Let's Begin 💕
+  </button>
+
+</header>
+
+
+<!-- GIFT -->
+
+<section id="gift">
+
+  <h2>🎁 A Special Gift For You</h2>
+
+  <p>Tap the gift to open your surprise!</p>
+
+  <div class="gift" onclick="openGift()">
+    🎁
+  </div>
+
+  <div id="giftMessage" class="hidden message">
+
+    <h2>Surprise Maham! 💗</h2>
+
+    <p>
+      You are precious, special and deserving
+      of beautiful happiness.
+    </p>
+
+    <p>
+      May Allah fill your life with countless
+      blessings. Ameen! 🤍
+    </p>
+
+  </div>
+
+</section>
+
+
+<!-- EMOTIONAL MESSAGES -->
+
+<section>
+
+  <h2>🥹 A Little Message For You</h2>
+
+  <div id="emotional" class="message">
+    Maham, even the strongest hearts deserve
+    a little rest. Always take care of yourself. ❤️
+  </div>
+
+  <button onclick="nextEmotional()">
+    Another Message 🌸
+  </button>
+
+</section>
+
+
+<!-- FUNNY MESSAGES -->
+
+<section>
+
+  <h2>😂 Smile Please!</h2>
+
+  <div id="funny" class="message">
+    اداسی صاحبہ! آج مہام سے دور رہیں،
+    خوشیوں کی انٹری ہو چکی ہے! 😂
+  </div>
+
+  <button onclick="nextFunny()">
+    Make Me Laugh 😂
+  </button>
+
+</section>
+
+
+<!-- LETTERS -->
+
+<section>
+
+  <h2>💌 Open Your Little Letters</h2>
+
+  <p>Choose any envelope you like!</p>
+
+  <button onclick="letter(0)">💌 Letter 1</button>
+
+  <button onclick="letter(1)">💌 Letter 2</button>
+
+  <button onclick="letter(2)">💌 Letter 3</button>
+
+  <div id="letterBox" class="message">
+    Your little letters are waiting for you. 💗
+  </div>
+
+</section>
+
+
+<!-- WISH -->
+
+<section>
+
+  <h2>🌷 A Wish For Maham</h2>
+
+  <div class="flower">🌸 🦋 🌷</div>
+
+  <p>
+    May your days become brighter,
+    your heart find peace,
+    and your life be filled with beautiful moments.
+  </p>
+
+  <button onclick="showWish()">
+    Make A Wish ✨
+  </button>
+
+  <div id="wish" class="hidden message">
+    May Allah grant you everything good for you.
+    Ameen! 💗
+  </div>
+
+</section>
+
+
+<!-- FINAL MESSAGE -->
+
+<section>
+
+  <h2>💗 One Last Thing</h2>
+
+  <p>
+    Maham, you don't have to smile every moment.
+    It is okay to have difficult days too.
+
+    You matter, your dreams matter,
+    and your happiness matters.
+  </p>
+
+  <h2 style="margin-top:20px">
+    Keep Smiling, Maham! 🌸
+  </h2>
+
+  <p>Made with lots of good wishes. ❤️</p>
+
+</section>
+
+
+<footer>
+  <p>🌷 A Little Smile, Just For You 🌷</p>
+</footer>
+
+</div>
+
+
+<script>
+
+// PASSWORD
+// This is a simple screen lock, not secure authentication.
+
+const SECRET_PASSWORD = "MahamSmile26";
+
+function unlock() {
+
+  const entered =
+    document.getElementById("password").value;
+
+  if (entered === SECRET_PASSWORD) {
+
+    document.getElementById("login")
+      .classList.add("hidden");
+
+    document.getElementById("website")
+      .classList.remove("hidden");
+
+    hearts();
+
+  } else {
+
+    document.getElementById("error").textContent =
+      "Oops! Wrong password. Try again 💗";
+
+  }
+
+}
+
+document.getElementById("password")
+.addEventListener("keydown", function(e) {
+
+  if (e.key === "Enter") unlock();
+
+});
+
+
+function goTo(id) {
+
+  document.getElementById(id)
+    .scrollIntoView({behavior:"smooth"});
+
+}
+
+
+function openGift() {
+
+  document.getElementById("giftMessage")
+    .classList.remove("hidden");
+
+  hearts();
+
+}
+
+
+// EMOTIONAL MESSAGES
+
+const emotionalMessages = [
+
+  "Maham, you deserve peace, love and countless reasons to smile. ❤️",
+
+  "Some days are difficult, but they don't define your whole story. 🌷",
+
+  "You don't always have to be strong. It's okay to rest. 🥹",
+
+  "May Allah replace every worry with peace and happiness. Ameen. 🤍",
+
+  "Never forget how valuable and special you are. 💗",
+
+  "Your dreams deserve a beautiful future. Keep believing. ✨",
+
+  "Even after a cloudy day, sunshine returns. 🌸"
+
+];
+
+let ei = 0;
+
+function nextEmotional() {
+
+  document.getElementById("emotional").textContent =
+    emotionalMessages[ei];
+
+  ei = (ei + 1) % emotionalMessages.length;
+
+}
+
+
+// FUNNY MESSAGES
+
+const funnyMessages = [
+
+  "اداسی صاحبہ! آج مہام سے دور رہیں، خوشیوں کی انٹری ہو چکی ہے! 😂",
+
+  "Maham! Smile please, your smile is missing from the world! 😁",
+
+  "اتنی خاموشی؟ لگتا ہے مسکراہٹ نے استعفیٰ دے دیا ہے! 🤣",
+
+  "آج کا مشن: کم از کم تین بار ہنسنا! 😂",
+
+  "Breaking News: Maham کی مسکراہٹ واپس لانے کی کوشش جاری ہے! 📰",
+
+  "اداسی کا پیکج ختم، اب خوشی کا پیکج ایکٹیویٹ کریں! 💗"
+
+];
+
+let fi = 0;
+
+function nextFunny() {
+
+  document.getElementById("funny").textContent =
+    funnyMessages[fi];
+
+  fi = (fi + 1) % funnyMessages.length;
+
+}
+
+
+// LETTERS
+
+const letters = [
+
+  "Dear Maham, you are more special than you realize. May life always bring you peace and happiness. 💗",
+
+  "Dear Maham, you deserve kindness, respect and beautiful opportunities. Never stop dreaming. 🌷",
+
+  "Dear Maham, whenever life feels difficult, remember that you deserve love, care and beautiful days ahead. 🤍"
+
+];
+
+function letter(index) {
+
+  document.getElementById("letterBox").textContent =
+    letters[index];
+
+  hearts();
+
+}
+
+
+// WISH
+
+function showWish() {
+
+  document.getElementById("wish")
+    .classList.remove("hidden");
+
+  hearts();
+
+}
+
+
+// FLOATING HEARTS
+
+function hearts() {
+
+  const symbols = ["💗","💕","🌸","✨","🦋"];
+
+  for (let i = 0; i < 18; i++) {
+
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+
+    heart.textContent =
+      symbols[Math.floor(Math.random() * symbols.length)];
+
+    heart.style.left =
+      Math.random() * 100 + "vw";
+
+    heart.style.fontSize =
+      (15 + Math.random() * 20) + "px";
+
+    heart.style.animationDuration =
+      (3 + Math.random() * 3) + "s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 6000);
+
+  }
+
+}
+
+</script>
+
+</body>
+</html>
