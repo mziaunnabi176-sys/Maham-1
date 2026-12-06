@@ -129,13 +129,10 @@ footer {
   min-height: 100vh;
   padding: 100px 15px;
 }
-
 </style>
 </head>
 
 <body>
-
-<!-- PASSWORD SCREEN -->
 
 <div id="login">
 
@@ -165,9 +162,6 @@ footer {
 
 </div>
 
-
-<!-- MAIN WEBSITE -->
-
 <div id="website" class="hidden">
 
 <header>
@@ -189,9 +183,6 @@ footer {
   </button>
 
 </header>
-
-
-<!-- GIFT -->
 
 <section id="gift">
 
@@ -221,9 +212,6 @@ footer {
 
 </section>
 
-
-<!-- EMOTIONAL MESSAGES -->
-
 <section>
 
   <h2>🥹 A Little Message For You</h2>
@@ -239,15 +227,12 @@ footer {
 
 </section>
 
-
-<!-- FUNNY MESSAGES -->
-
 <section>
 
   <h2>😂 Smile Please!</h2>
 
   <div id="funny" class="message">
-    اداسی صاحبہ! آج مہام سے دور رہیں،
+    اداسی صاحبہ! آج ماہم سے دور رہیں،
     خوشیوں کی انٹری ہو چکی ہے! 😂
   </div>
 
@@ -256,9 +241,6 @@ footer {
   </button>
 
 </section>
-
-
-<!-- LETTERS -->
 
 <section>
 
@@ -277,9 +259,6 @@ footer {
   </div>
 
 </section>
-
-
-<!-- WISH -->
 
 <section>
 
@@ -304,9 +283,6 @@ footer {
 
 </section>
 
-
-<!-- FINAL MESSAGE -->
-
 <section>
 
   <h2>💗 One Last Thing</h2>
@@ -327,18 +303,15 @@ footer {
 
 </section>
 
-
 <footer>
   <p>🌷 A Little Smile, Just For You 🌷</p>
 </footer>
 
 </div>
 
-
 <script>
 
 // PASSWORD
-// This is a simple screen lock, not secure authentication.
 
 const SECRET_PASSWORD = "MahamSmile26";
 
@@ -373,14 +346,12 @@ document.getElementById("password")
 
 });
 
-
 function goTo(id) {
 
   document.getElementById(id)
     .scrollIntoView({behavior:"smooth"});
 
 }
-
 
 function openGift() {
 
@@ -390,7 +361,6 @@ function openGift() {
   hearts();
 
 }
-
 
 // EMOTIONAL MESSAGES
 
@@ -423,12 +393,11 @@ function nextEmotional() {
 
 }
 
-
 // FUNNY MESSAGES
 
 const funnyMessages = [
 
-  "اداسی صاحبہ! آج مہام سے دور رہیں، خوشیوں کی انٹری ہو چکی ہے! 😂",
+  "اداسی صاحبہ! آج ماہم سے دور رہیں، خوشیوں کی انٹری ہو چکی ہے! 😂",
 
   "Maham! Smile please, your smile is missing from the world! 😁",
 
@@ -453,7 +422,6 @@ function nextFunny() {
 
 }
 
-
 // LETTERS
 
 const letters = [
@@ -475,7 +443,6 @@ function letter(index) {
 
 }
 
-
 // WISH
 
 function showWish() {
@@ -486,7 +453,6 @@ function showWish() {
   hearts();
 
 }
-
 
 // FLOATING HEARTS
 
